@@ -9,4 +9,4 @@ Resources for identifying or correlating public usernames across platforms.
 | Namecheckup | https://namecheckup.com/ | Free | Username and social profile lookup. |
 | Check Usernames | https://checkusernames.com/ | Free | Multi-site username checker. |
 | Namecheckr | https://www.namecheckr.com/ | Free | Username and domain availability checks. |
-| UserSearch | https://usersearch.org/ | Freemium | Aggregated people/username search pivot tool. |
+| UserSearch | https://usersearch.com/ | Freemium | Aggregated people/username search pivot tool. |
