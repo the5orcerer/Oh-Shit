@@ -16,3 +16,4 @@ Breach-monitoring and exposure-check resources. Use only for authorized defensiv
 | DeHashed | https://www.dehashed.com/ | Paid | Breach and credential data search platform. |
 | BreachDirectory | https://breachdirectory.org/ | Paid | Search portal for breached identity data. |
 | Hudson Rock Cybercrime Tools | https://www.hudsonrock.com/threat-intelligence-cybercrime-tools | Free | Infostealer infection and exposure checks. |
+| VantaPrism | https://vantaprism.io/threat-report | Free | Infostealer exposure scan for domains, emails, usernames and IPs. |
