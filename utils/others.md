@@ -10,6 +10,7 @@ Supporting utilities and references that do not fit a single primary category.
 | Mylnikov Geo API | https://api.mylnikov.org/geolocation/wifi?v=1.1&data=open&bssid=%7BBSSID%7D | Free | Wi-Fi BSSID geolocation lookup API. |
 | IACA Dark Web Tools | https://iaca-darkweb-tools.com/ | Free | Dark-web investigation resource hub. |
 | BitcoinWhosWho | https://www.bitcoinwhoswho.com/ | Freemium | Blockchain address risk and scam tagging resource. |
+| Nanexplorer | https://nanexplorer.com/ | Free | Nano (XNO) block explorer: account history, balance and receivable funds for `nano_` addresses. |
 | MsgSafe | https://www.msgsafe.io/ | Freemium | Secure messaging/email service. |
 | Emkei Mailer | https://emkei.cz/ | Free | Email simulation/testing tool (do not use for abuse). |
 | ShrinkTheWeb | https://shrinktheweb.com/ | Freemium | Website screenshot capture service. |
